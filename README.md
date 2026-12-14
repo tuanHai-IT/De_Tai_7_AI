@@ -104,14 +104,3 @@ Chi tiết công việc và đóng góp của từng thành viên:
 | **Lê Dương Anh Khoa** | Giải thuật Di truyền (`core/ga.py`): chọn lọc, ba kiểu lai ghép, đột biến, elitism; giao diện CustomTkinter (`app_customtkinter/`) | Mục 2.1, 2.3.1, 2.3.2 và phần GA của mục 2.3.3 | Trình bày GA và cách mã hóa lời giải; demo bản gọn CustomTkinter | 100% |
 | **Võ Hoàng Tuấn Hải** | Thuật toán Bầy quạ và rời rạc hóa (`core/csa.py`); giao diện Dear PyGui (`app_dearpygui/`) | Mục 2.2, phần CSA của mục 2.3.3, Chương 4 | Trình bày CSA và cách rời rạc hóa; demo cuộc đua GA và CSA | 100% |
 | **Nguyễn Đức Trung** | Thực nghiệm (`core/experiments.py`, `run_experiments.py`), xuất CSV và biểu đồ; giao diện web Streamlit (`app_streamlit/`) | Chương 3, Phụ lục | Trình bày kết quả thực nghiệm; demo Streamlit | 100% |
-
-**Lưu ý**: Cả 4 thành viên đều cần đọc hiểu toàn bộ mã nguồn để phục vụ phần trình bày và trả lời câu hỏi vấn đáp.
-
-## 7. Câu hỏi vấn đáp thường gặp (gợi ý)
-
-1. *Vì sao dùng Fitness = 1/(1+cost)?* Để chuyển bài toán cực tiểu cost thành cực đại fitness. Cách này cho giá trị nằm trong (0, 1], dùng được trực tiếp cho chọn lọc roulette P(hi) = Fitness(hi)/ΣFitness, và θ = 1 tương ứng lời giải hoàn hảo.
-2. *Tại sao trọng số vi phạm cứng là 100?* Để một vi phạm cứng luôn "đắt" hơn mọi tổ hợp vi phạm mềm có thể xảy ra, nên thuật toán ưu tiên lời giải khả thi trước.
-3. *CSA gốc chạy trên số thực, nhóm áp dụng cho lịch như thế nào?* Xem mục 4. AP và fl vẫn giữ đúng vai trò: AP quyết định khám phá hay khai thác, fl quyết định độ dài bước nhảy.
-4. *Điểm khác nhau cốt lõi giữa GA và CSA?* GA không có trí nhớ cá thể; thế hệ mới thay thế thế hệ cũ và thông tin được trao đổi qua lai ghép. CSA có trí nhớ m_i; mỗi con quạ học từ trí nhớ của con khác.
-5. *Elitism có trong slide không?* Không. Đây là phần mở rộng để không làm mất lời giải tốt nhất. Có thể tắt elitism trên giao diện để so sánh.
-6. *So sánh có công bằng không?* Có. Hai thuật toán dùng cùng kích thước quần thể, cùng số vòng lặp (tức cùng số lần đánh giá fitness) và cùng seed.
