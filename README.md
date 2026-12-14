@@ -94,19 +94,18 @@ Nhận xét chính:
 
 Chi tiết xem `results/*.csv` và `results/*.png`.
 
-## 6. Phân công nhiệm vụ (5 thành viên)
+## 6. Phân công nhiệm vụ (4 thành viên)
 
-Phân công này bám theo các cột trong bảng chấm điểm. Điền tên thành viên vào chỗ `...`.
+Chi tiết công việc và đóng góp của từng thành viên:
 
-| Thành viên | Code (C) | Báo cáo (R) | Trình bày / QA |
-|---|---|---|---|
-| TV1 – ... (Trưởng nhóm) | **C-Modulization**: `core/problem.py`, `core/result.py`, dữ liệu mẫu; ghép nối module | **Chương 1**: tổng quan, phát biểu bài toán dạng CSP | Mở đầu, giới thiệu bài toán |
-| TV2 – ... | **C-Algo setup (GA)**: `core/ga.py`, `app_customtkinter/` | **Chương 2 (phần GA)** | Trình bày GA, demo bản CustomTkinter |
-| TV3 – ... | **C-Algo setup (CSA)**: `core/csa.py`, phần rời rạc hóa, `app_dearpygui/` | **Chương 2 (phần CSA)** | Trình bày CSA, giải thích rời rạc hóa |
-| TV4 – ... | **C-Experiments**: `core/experiments.py`, `run_experiments.py`, `app_streamlit/` | **Chương 4**: thực nghiệm, so sánh, kết luận | Trình bày kết quả, demo Streamlit |
-| TV5 – ... | **C-GUI**: `app_pyside6/` (giao diện chính) | **Chương 3**: thiết kế và cài đặt chương trình, giao diện | Demo trang Lịch, tổng kết |
+| Thành viên | Mã nguồn | Báo cáo | Thuyết trình và trả lời câu hỏi | Đóng góp |
+|---|---|---|---|---|
+| **Lý Minh Đạt** | Mô hình bài toán và dữ liệu (`core/problem.py`, `core/result.py`), điểm khởi động `main.py`, ghép nối các mô-đun; giao diện chính PySide6 (`app_pyside6/`); lập kế hoạch và phân công | Lời cảm ơn, Chương 1, mục 2.3.4, tổng hợp và định dạng báo cáo | Giới thiệu đề tài, mô hình CSP và hàm cost; demo ứng dụng PySide6 | 25% |
+| **Lê Dương Anh Khoa** | Giải thuật Di truyền (`core/ga.py`): chọn lọc, ba kiểu lai ghép, đột biến, elitism; giao diện CustomTkinter (`app_customtkinter/`) | Mục 2.1, 2.3.1, 2.3.2 và phần GA của mục 2.3.3 | Trình bày GA và cách mã hóa lời giải; demo bản gọn CustomTkinter | 25% |
+| **Võ Hoàng Tuấn Hải** | Thuật toán Bầy quạ và rời rạc hóa (`core/csa.py`); giao diện Dear PyGui (`app_dearpygui/`) | Mục 2.2, phần CSA của mục 2.3.3, Chương 4 | Trình bày CSA và cách rời rạc hóa; demo cuộc đua GA và CSA | 25% |
+| **Nguyễn Đức Trung** | Thực nghiệm (`core/experiments.py`, `run_experiments.py`), xuất CSV và biểu đồ; giao diện web Streamlit (`app_streamlit/`) | Chương 3, Phụ lục | Trình bày kết quả thực nghiệm; demo Streamlit | 25% |
 
-**C-Task distribution**: chính là bảng trên. Ngoài ra nên ghi tên người phụ trách ở đầu mỗi file. **Cả 5 người đều cần đọc hiểu toàn bộ code để trả lời QA.**
+**Lưu ý**: Cả 4 thành viên đều cần đọc hiểu toàn bộ mã nguồn để phục vụ phần trình bày và trả lời câu hỏi vấn đáp.
 
 ## 7. Câu hỏi vấn đáp thường gặp (gợi ý)
 
