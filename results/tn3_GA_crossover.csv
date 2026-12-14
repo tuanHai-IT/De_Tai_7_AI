@@ -1,0 +1,4 @@
+﻿runs,best,mean,std,worst,feasible_rate,mean_hard,mean_soft,mean_iters,mean_evals,mean_time,algorithm,param,value
+10,0,0,0.0,0,100.0,0,0,78.8,3990,0.111,GA,crossover,1 điểm
+10,0,0,0.0,0,100.0,0,0,84.6,4280,0.117,GA,crossover,2 điểm
+10,0,0,0.0,0,100.0,0,0,71.5,3625,0.111,GA,crossover,đồng nhất

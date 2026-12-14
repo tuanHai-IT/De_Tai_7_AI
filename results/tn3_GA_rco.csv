@@ -1,0 +1,6 @@
+﻿runs,best,mean,std,worst,feasible_rate,mean_hard,mean_soft,mean_iters,mean_evals,mean_time,algorithm,param,value
+10,0,0,0.0,0,100.0,0,0,86.8,4390,0.113,GA,rco,0.2
+10,0,0,0.0,0,100.0,0,0,82.2,4160,0.11,GA,rco,0.4
+10,0,0,0.0,0,100.0,0,0,85.5,4325,0.115,GA,rco,0.6
+10,0,0,0.0,0,100.0,0,0,84.6,4280,0.116,GA,rco,0.8
+10,0,0,0.0,0,100.0,0,0,81,4100,0.112,GA,rco,0.95
