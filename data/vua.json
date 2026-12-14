@@ -1,0 +1,402 @@
+{
+  "name": "Bộ dữ liệu Vừa",
+  "n_days": 5,
+  "n_periods": 4,
+  "courses": [
+    {
+      "id": "HP001",
+      "name": "An toàn thông tin",
+      "teacher": "GV10",
+      "group": "K47-A",
+      "students": 55,
+      "sessions": 2,
+      "room_type": "LT"
+    },
+    {
+      "id": "HP002",
+      "name": "Kinh tế vĩ mô",
+      "teacher": "GV05",
+      "group": "K47-A",
+      "students": 55,
+      "sessions": 1,
+      "room_type": "LT"
+    },
+    {
+      "id": "HP003",
+      "name": "Học máy",
+      "teacher": "GV09",
+      "group": "K47-A",
+      "students": 55,
+      "sessions": 1,
+      "room_type": "LT"
+    },
+    {
+      "id": "HP004",
+      "name": "Phân tích dữ liệu",
+      "teacher": "GV09",
+      "group": "K47-A",
+      "students": 55,
+      "sessions": 1,
+      "room_type": "LT"
+    },
+    {
+      "id": "HP005",
+      "name": "Tài chính doanh nghiệp",
+      "teacher": "GV08",
+      "group": "K47-A",
+      "students": 55,
+      "sessions": 2,
+      "room_type": "LT"
+    },
+    {
+      "id": "HP006",
+      "name": "Mạng máy tính",
+      "teacher": "GV02",
+      "group": "K47-B",
+      "students": 55,
+      "sessions": 1,
+      "room_type": "LT"
+    },
+    {
+      "id": "HP007",
+      "name": "Học máy",
+      "teacher": "GV01",
+      "group": "K47-B",
+      "students": 55,
+      "sessions": 2,
+      "room_type": "LT"
+    },
+    {
+      "id": "HP008",
+      "name": "Phân tích dữ liệu",
+      "teacher": "GV06",
+      "group": "K47-B",
+      "students": 55,
+      "sessions": 2,
+      "room_type": "LT"
+    },
+    {
+      "id": "HP009",
+      "name": "Cấu trúc dữ liệu",
+      "teacher": "GV08",
+      "group": "K47-B",
+      "students": 55,
+      "sessions": 1,
+      "room_type": "LT"
+    },
+    {
+      "id": "HP010",
+      "name": "Toán rời rạc (TH)",
+      "teacher": "GV11",
+      "group": "K47-B",
+      "students": 55,
+      "sessions": 1,
+      "room_type": "TH"
+    },
+    {
+      "id": "HP011",
+      "name": "Toán rời rạc (TH)",
+      "teacher": "GV03",
+      "group": "K47-C",
+      "students": 60,
+      "sessions": 2,
+      "room_type": "TH"
+    },
+    {
+      "id": "HP012",
+      "name": "Quản trị học",
+      "teacher": "GV02",
+      "group": "K47-C",
+      "students": 80,
+      "sessions": 1,
+      "room_type": "LT"
+    },
+    {
+      "id": "HP013",
+      "name": "Thương mại điện tử",
+      "teacher": "GV10",
+      "group": "K47-C",
+      "students": 80,
+      "sessions": 1,
+      "room_type": "LT"
+    },
+    {
+      "id": "HP014",
+      "name": "Mạng máy tính",
+      "teacher": "GV08",
+      "group": "K47-C",
+      "students": 80,
+      "sessions": 1,
+      "room_type": "LT"
+    },
+    {
+      "id": "HP015",
+      "name": "Cấu trúc dữ liệu",
+      "teacher": "GV12",
+      "group": "K47-C",
+      "students": 80,
+      "sessions": 2,
+      "room_type": "LT"
+    },
+    {
+      "id": "HP016",
+      "name": "Mạng máy tính",
+      "teacher": "GV06",
+      "group": "K48-A",
+      "students": 55,
+      "sessions": 1,
+      "room_type": "LT"
+    },
+    {
+      "id": "HP017",
+      "name": "Tiếng Anh chuyên ngành (TH)",
+      "teacher": "GV10",
+      "group": "K48-A",
+      "students": 55,
+      "sessions": 1,
+      "room_type": "TH"
+    },
+    {
+      "id": "HP018",
+      "name": "Kinh tế vi mô",
+      "teacher": "GV01",
+      "group": "K48-A",
+      "students": 55,
+      "sessions": 2,
+      "room_type": "LT"
+    },
+    {
+      "id": "HP019",
+      "name": "Trí tuệ nhân tạo (TH)",
+      "teacher": "GV11",
+      "group": "K48-A",
+      "students": 55,
+      "sessions": 2,
+      "room_type": "TH"
+    },
+    {
+      "id": "HP020",
+      "name": "Lập trình Python (TH)",
+      "teacher": "GV05",
+      "group": "K48-A",
+      "students": 55,
+      "sessions": 2,
+      "room_type": "TH"
+    },
+    {
+      "id": "HP021",
+      "name": "Cơ sở dữ liệu",
+      "teacher": "GV07",
+      "group": "K48-B",
+      "students": 60,
+      "sessions": 1,
+      "room_type": "LT"
+    },
+    {
+      "id": "HP022",
+      "name": "Lập trình Python",
+      "teacher": "GV09",
+      "group": "K48-B",
+      "students": 60,
+      "sessions": 1,
+      "room_type": "LT"
+    },
+    {
+      "id": "HP023",
+      "name": "Trí tuệ nhân tạo",
+      "teacher": "GV07",
+      "group": "K48-B",
+      "students": 60,
+      "sessions": 2,
+      "room_type": "LT"
+    },
+    {
+      "id": "HP024",
+      "name": "Kinh tế vi mô",
+      "teacher": "GV04",
+      "group": "K48-B",
+      "students": 60,
+      "sessions": 1,
+      "room_type": "LT"
+    },
+    {
+      "id": "HP025",
+      "name": "Mạng máy tính",
+      "teacher": "GV07",
+      "group": "K48-B",
+      "students": 60,
+      "sessions": 1,
+      "room_type": "LT"
+    },
+    {
+      "id": "HP026",
+      "name": "Thương mại điện tử",
+      "teacher": "GV02",
+      "group": "K48-C",
+      "students": 35,
+      "sessions": 2,
+      "room_type": "LT"
+    },
+    {
+      "id": "HP027",
+      "name": "Học máy",
+      "teacher": "GV03",
+      "group": "K48-C",
+      "students": 35,
+      "sessions": 1,
+      "room_type": "LT"
+    },
+    {
+      "id": "HP028",
+      "name": "Lập trình Web",
+      "teacher": "GV01",
+      "group": "K48-C",
+      "students": 35,
+      "sessions": 1,
+      "room_type": "LT"
+    },
+    {
+      "id": "HP029",
+      "name": "Kinh tế vi mô (TH)",
+      "teacher": "GV05",
+      "group": "K48-C",
+      "students": 35,
+      "sessions": 2,
+      "room_type": "TH"
+    },
+    {
+      "id": "HP030",
+      "name": "Xác suất thống kê (TH)",
+      "teacher": "GV01",
+      "group": "K48-C",
+      "students": 35,
+      "sessions": 1,
+      "room_type": "TH"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "A101",
+      "capacity": 100,
+      "type": "LT"
+    },
+    {
+      "id": "A102",
+      "capacity": 50,
+      "type": "LT"
+    },
+    {
+      "id": "A103",
+      "capacity": 60,
+      "type": "LT"
+    },
+    {
+      "id": "A104",
+      "capacity": 80,
+      "type": "LT"
+    },
+    {
+      "id": "LAB1",
+      "capacity": 60,
+      "type": "TH"
+    }
+  ],
+  "teachers": [
+    {
+      "id": "GV01",
+      "name": "Nguyễn Yến",
+      "unavailable": [
+        4,
+        7
+      ]
+    },
+    {
+      "id": "GV02",
+      "name": "Trần Phong",
+      "unavailable": [
+        5,
+        14
+      ]
+    },
+    {
+      "id": "GV03",
+      "name": "Hoàng Bình",
+      "unavailable": [
+        2,
+        7
+      ]
+    },
+    {
+      "id": "GV04",
+      "name": "Đỗ Sơn",
+      "unavailable": [
+        5,
+        10
+      ]
+    },
+    {
+      "id": "GV05",
+      "name": "Nguyễn Vy",
+      "unavailable": [
+        1,
+        18
+      ]
+    },
+    {
+      "id": "GV06",
+      "name": "Đặng Khoa",
+      "unavailable": [
+        8,
+        9
+      ]
+    },
+    {
+      "id": "GV07",
+      "name": "Huỳnh Trang",
+      "unavailable": [
+        3,
+        5
+      ]
+    },
+    {
+      "id": "GV08",
+      "name": "Võ Yến",
+      "unavailable": [
+        1,
+        18
+      ]
+    },
+    {
+      "id": "GV09",
+      "name": "Lê Quân",
+      "unavailable": [
+        8,
+        10
+      ]
+    },
+    {
+      "id": "GV10",
+      "name": "Lê Minh",
+      "unavailable": [
+        9,
+        16
+      ]
+    },
+    {
+      "id": "GV11",
+      "name": "Đặng Bình",
+      "unavailable": [
+        5,
+        8
+      ]
+    },
+    {
+      "id": "GV12",
+      "name": "Nguyễn Sơn",
+      "unavailable": [
+        10,
+        17
+      ]
+    }
+  ]
+}

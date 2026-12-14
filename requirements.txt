@@ -1,0 +1,6 @@
+PySide6>=6.5
+matplotlib>=3.6
+streamlit>=1.45
+pandas>=2.0
+dearpygui>=2.0
+customtkinter>=5.2
